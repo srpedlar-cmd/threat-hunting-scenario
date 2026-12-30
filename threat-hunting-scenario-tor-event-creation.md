@@ -75,9 +75,9 @@ DeviceFileEvents
 ---
 
 ## Created By:
-- **Author Name**: Josh Madakor
-- **Author Contact**: https://www.linkedin.com/in/joshmadakor/
-- **Date**: August 31, 2024
+- **Author Name**: Steven Pedlar
+- **Author Contact**: https://www.linkedin.com/in/steven-pedlar/
+- **Date**: 
 
 ## Validated By:
 - **Reviewer Name**: 
